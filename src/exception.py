@@ -2,7 +2,7 @@ import sys
 import logging
 def error_mesasage_detail(error,error_detail:sys):
     _,_,exc_tb=error_detail.exc_info()
-    file_name=exc_tb.tb_frame.f_fcode.co_filename
+    file_name=exc_tb.tb_frame.f_code.co_filename
     error_message="error occured in python script name [{}] line number[{}] error meassage[{}]".format(
     file_name,exc_tb.tb_lineno,str(error)
     )
